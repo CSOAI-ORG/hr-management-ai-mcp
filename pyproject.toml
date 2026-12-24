@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "hr-management-ai-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "Hr Management Ai MCP server. Tools: leave calculator, payroll estimator, performance review. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-hr-management-ai-mcp = "server:main"
-hr_management_ai_mcp = "server:main"
+hr-management-ai-mcp = "hr_management_ai_mcp.server:main"
+hr_management_ai_mcp = "hr_management_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["hr_management_ai_mcp"]
